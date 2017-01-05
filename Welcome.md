@@ -1,4 +1,4 @@
-# Welcome to Issabel wiki!
+## Welcome to Issabel wiki!
 
 Work in progress...
 
